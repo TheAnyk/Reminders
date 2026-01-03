@@ -1,0 +1,49 @@
+export component MainWindow inherits Window {
+    title: "Reminders";
+    always-on-top: true;
+    background: #222222ff;
+    
+
+    in property <string> name;
+    in property <string> desc;
+
+    in property <int> pos_x;
+    in property <int> pos_y;
+    
+    VerticalLayout {
+        alignment: LayoutAlignment.start;
+        padding: 20px;
+
+        Text {
+            text: name;
+            color: #12cd58;
+
+            preferred-width: 600px;
+            min-width: 400px;
+            min-height: 75px;
+            
+            font-size: 64px;
+            
+            vertical-alignment: TextVerticalAlignment.center;
+            horizontal-alignment: TextHorizontalAlignment.center;
+            
+            wrap: TextWrap.word-wrap;
+        }
+
+        Text {
+            text: desc;
+            color: #12cd58;
+
+            preferred-width: 600px;
+            min-width: 400px;
+            min-height: 75px;
+            
+            font-size: 32px;
+
+            vertical-alignment: TextVerticalAlignment.center;
+            horizontal-alignment: TextHorizontalAlignment.center;
+            
+            wrap: TextWrap.word-wrap;
+        }
+    }
+}
